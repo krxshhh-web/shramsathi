@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Shramsathi | Find Workers</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search verified electricians, plumbers, carpenters, painters, masons, welders and helpers by skill and city.">
+  <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-strip">
+    <div class="container d-flex justify-content-between">
+      <span class="hide-sm">Local workers for home and site work in Jamnagar, Rajkot and Morbi</span>
+      <span>Helpline : <a href="tel:+919876543210">+91 98765 43210</a> (Mon - Sat, 8 AM to 8 PM)</span>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Shram<span>sathi</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="workers.html">Find Workers</a></li>
+          <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0"><a class="btn btn-accent btn-sm" href="post-job.html">Post a Job</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <div class="container">
+      <h1>Find Workers</h1>
+      <p class="crumbs"><a href="index.html">Home</a> / Find Workers</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:32px;">
+    <div class="container">
+
+      <form class="filter-bar row g-2" id="filterForm">
+        <div class="col-md-5">
+          <label class="form-label" for="q">Skill or name</label>
+          <input class="form-control" id="q" placeholder="e.g. Electrician">
+        </div>
+        <div class="col-6 col-md-3">
+          <label class="form-label" for="city">City</label>
+          <select class="form-select" id="city">
+            <option value="all">All cities</option>
+            <option>Jamnagar</option>
+            <option>Rajkot</option>
+            <option>Morbi</option>
+          </select>
+        </div>
+        <div class="col-6 col-md-4">
+          <label class="form-label" for="sort">Sort by</label>
+          <select class="form-select" id="sort">
+            <option value="rating">Highest rating</option>
+            <option value="wage">Lowest wage</option>
+          </select>
+        </div>
+      </form>
+
+      <p class="text-muted my-3" id="resultCount">Showing 8 of 8 workers</p>
+
+      <div class="row g-4" id="workerList">
+        <div class="col-sm-6 col-lg-4 col-xl-3">
+          <div class="worker-card" data-name="Ramesh Parmar" data-skill="Electrician" data-city="Jamnagar" data-rating="4.8" data-rate="750">
+            <img src="../images/electrician.jpg" alt="Electrician Ramesh Parmar">
+            <div class="body">
+              <h3>Ramesh Parmar</h3>
+              <div class="meta">Electrician &middot; Jamnagar &middot; 8 yrs experience</div>
+              <div class="tags"><span class="tag tag-orange">&#9733; 4.8</span> <span class="tag tag-green">Verified</span></div>
+              <div class="foot">
+                <span class="rate">&#8377; 750 <small>/ day</small></span>
+                <a class="btn btn-line btn-sm" href="profile.html?w=ramesh">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl-3">
+          <div class="worker-card" data-name="Mahesh Chauhan" data-skill="Plumber" data-city="Jamnagar" data-rating="4.6" data-rate="700">
+            <img src="../images/plumber.jpg" alt="Plumber Mahesh Chauhan">
+            <div class="body">
+              <h3>Mahesh Chauhan</h3>
+              <div class="meta">Plumber &middot; Jamnagar &middot; 6 yrs experience</div>
+              <div class="tags"><span class="tag tag-orange">&#9733; 4.6</span> <span class="tag tag-green">Verified</span></div>
+              <div class="foot">
+                <span class="rate">&#8377; 700 <small>/ day</small></span>
+                <a class="btn btn-line btn-sm" href="profile.html?w=mahesh">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl-3">
+          <div class="worker-card" data-name="Kishan Vora" data-skill="Carpenter" data-city="Rajkot" data-rating="4.9" data-rate="850">
+            <img src="../images/carpenter.jpg" alt="Carpenter Kishan Vora">
+            <div class="body">
+              <h3>Kishan Vora</h3>
+              <div class="meta">Carpenter &middot; Rajkot &middot; 10 yrs experience</div>
+              <div class="tags"><span class="tag tag-orange">&#9733; 4.9</span> <span class="tag tag-green">Verified</span></div>
+              <div class="foot">
+                <span class="rate">&#8377; 850 <small>/ day</small></span>
+                <a class="btn btn-line btn-sm" href="profile.html?w=kishan">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl-3">
+          <div class="worker-card" data-name="Suresh Makwana" data-skill="Painter" data-city="Jamnagar" data-rating="4.5" data-rate="650">
+            <img src="../images/painter.jpg" alt="Painter Suresh Makwana">
+            <div class="body">
+              <h3>Suresh Makwana</h3>
+              <div class="meta">Painter &middot; Jamnagar &middot; 5 yrs experience</div>
+              <div class="tags"><span class="tag tag-orange">&#9733; 4.5</span> <span class="tag tag-green">Verified</span></div>
+              <div class="foot">
+                <span class="rate">&#8377; 650 <small>/ day</small></span>
+                <a class="btn btn-line btn-sm" href="profile.html?w=suresh">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl-3">
+          <div class="worker-card" data-name="Bhavesh Rathod" data-skill="Mason" data-city="Morbi" data-rating="4.7" data-rate="800">
+            <img src="../images/mason.jpg" alt="Mason Bhavesh Rathod">
+            <div class="body">
+              <h3>Bhavesh Rathod</h3>
+              <div class="meta">Mason &middot; Morbi &middot; 12 yrs experience</div>
+              <div class="tags"><span class="tag tag-orange">&#9733; 4.7</span> <span class="tag tag-green">Verified</span></div>
+              <div class="foot">
+                <span class="rate">&#8377; 800 <small>/ day</small></span>
+                <a class="btn btn-line btn-sm" href="profile.html?w=bhavesh">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl-3">
+          <div class="worker-card" data-name="Sunita Devi" data-skill="House Cleaner" data-city="Rajkot" data-rating="4.6" data-rate="450">
+            <img src="../images/cleaner.jpg" alt="House Cleaner Sunita Devi">
+            <div class="body">
+              <h3>Sunita Devi</h3>
+              <div class="meta">House Cleaner &middot; Rajkot &middot; 4 yrs experience</div>
+              <div class="tags"><span class="tag tag-orange">&#9733; 4.6</span> <span class="tag tag-green">Verified</span></div>
+              <div class="foot">
+                <span class="rate">&#8377; 450 <small>/ day</small></span>
+                <a class="btn btn-line btn-sm" href="profile.html?w=sunita">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl-3">
+          <div class="worker-card" data-name="Imran Shaikh" data-skill="Welder" data-city="Morbi" data-rating="4.7" data-rate="900">
+            <img src="../images/welder.jpg" alt="Welder Imran Shaikh">
+            <div class="body">
+              <h3>Imran Shaikh</h3>
+              <div class="meta">Welder &middot; Morbi &middot; 9 yrs experience</div>
+              <div class="tags"><span class="tag tag-orange">&#9733; 4.7</span> <span class="tag tag-green">Verified</span></div>
+              <div class="foot">
+                <span class="rate">&#8377; 900 <small>/ day</small></span>
+                <a class="btn btn-line btn-sm" href="profile.html?w=imran">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl-3">
+          <div class="worker-card" data-name="Vijay Jadeja" data-skill="Driver and Loader" data-city="Jamnagar" data-rating="4.4" data-rate="600">
+            <img src="../images/driver.jpg" alt="Driver and Loader Vijay Jadeja">
+            <div class="body">
+              <h3>Vijay Jadeja</h3>
+              <div class="meta">Driver and Loader &middot; Jamnagar &middot; 7 yrs experience</div>
+              <div class="tags"><span class="tag tag-orange">&#9733; 4.4</span> <span class="tag tag-green">Verified</span></div>
+              <div class="foot">
+                <span class="rate">&#8377; 600 <small>/ day</small></span>
+                <a class="btn btn-line btn-sm" href="profile.html?w=vijay">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="box box-pad text-center mt-4 d-none" id="noResults">
+        <h3 class="h5">No worker found</h3>
+        <p class="mb-0">Try a different skill or choose &ldquo;All cities&rdquo;.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-5">
+          <div class="footer-brand">Shram<span>sathi</span></div>
+          <p class="mt-2 mb-0">A labour and local worker service platform. We connect families, shops and
+            small builders with verified electricians, plumbers, carpenters, painters, masons, welders
+            and helpers.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="workers.html">Find Workers</a></li>
+            <li><a href="post-job.html">Post a Job</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h4>Contact</h4>
+          <ul>
+            <li>support@shramsathi.in</li>
+            <li>+91 98765 43210</li>
+            <li>Government Polytechnic Road,<br>Jamnagar, Gujarat</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom d-flex flex-column flex-md-row justify-content-between">
+      <span>&copy; 2026 Shramsathi. All rights reserved.</span>
+      <span>Made by Krish Jod (256250307044) &middot; Computer Engineering, Government Polytechnic Jamnagar</span>
+    </div>
+  </footer>
+
+  <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

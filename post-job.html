@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Shramsathi | Post a Job</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Post your work on Shramsathi and get a verified worker at a clear daily wage.">
+  <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-strip">
+    <div class="container d-flex justify-content-between">
+      <span class="hide-sm">Local workers for home and site work in Jamnagar, Rajkot and Morbi</span>
+      <span>Helpline : <a href="tel:+919876543210">+91 98765 43210</a> (Mon - Sat, 8 AM to 8 PM)</span>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Shram<span>sathi</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="workers.html">Find Workers</a></li>
+          <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0"><a class="btn btn-accent btn-sm" href="post-job.html">Post a Job</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <div class="container">
+      <h1>Post a Job</h1>
+      <p class="crumbs"><a href="index.html">Home</a> / Post a Job</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:36px;">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-8">
+          <div class="box box-pad">
+            <h2 class="h4 mb-3">Tell us about your work</h2>
+            <div class="msg-ok mb-3 d-none" id="formMsg"></div>
+            <p class="tag tag-orange mb-3 d-none" id="workerNote"></p>
+
+            <form class="js-form row g-3" id="jobForm" novalidate
+                  data-msg="formMsg" data-text="Thank you{name}. Your job has been posted and a worker will be assigned soon.">
+              <div class="col-md-6">
+                <label class="form-label" for="jname">Your name</label>
+                <input class="form-control" id="jname" data-name required>
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="jmobile">Mobile number</label>
+                <div class="input-group has-validation">
+                  <span class="input-group-text">+91</span>
+                  <input class="form-control" id="jmobile" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10 digit number" required>
+                  <div class="invalid-feedback">Enter a 10 digit mobile number.</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="workType">Type of work</label>
+                <select class="form-select" id="workType">
+                  <option>Electrician</option><option>Plumber</option><option>Carpenter</option>
+                  <option>Painter</option><option>Mason</option><option>House Cleaner</option>
+                  <option>Welder</option><option>Driver and Loader</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label" for="jcity">City</label>
+                <select class="form-select" id="jcity"><option>Jamnagar</option><option>Rajkot</option><option>Morbi</option></select>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label" for="jdate">Date</label>
+                <input class="form-control" id="jdate" type="date" required>
+                <div class="invalid-feedback">Choose a date.</div>
+              </div>
+              <div class="col-6 col-md-4">
+                <label class="form-label" for="jcount">Workers needed</label>
+                <input class="form-control" id="jcount" type="number" min="1" value="1" required>
+              </div>
+              <div class="col-6 col-md-4">
+                <label class="form-label" for="jbudget">Budget per day</label>
+                <div class="input-group"><span class="input-group-text">&#8377;</span><input class="form-control" id="jbudget" type="number" min="0" placeholder="800"></div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="jdesc">Work description</label>
+                <textarea class="form-control" id="jdesc" rows="4" placeholder="Describe the work in a few lines" required></textarea>
+                <div class="invalid-feedback">Please describe the work.</div>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="jmat" checked>
+                  <label class="form-check-label" for="jmat">I will provide the material</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-accent me-2">Post Job</button>
+                <button type="reset" class="btn btn-line">Reset</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="box box-pad mb-3">
+            <h3 class="h5">Daily wage guide</h3>
+            <table class="wage-table">
+              <tr><td>Helper</td><td>&#8377; 450</td></tr>
+              <tr><td>Skilled worker</td><td>&#8377; 750</td></tr>
+              <tr><td>Expert / supervisor</td><td>&#8377; 1,200</td></tr>
+            </table>
+            <p class="small text-muted mb-0 mt-2">Wage is for 8 working hours. Material is charged separately.</p>
+          </div>
+          <div class="box box-pad" style="border-left:4px solid var(--orange);">
+            <h3 class="h5">Same day service</h3>
+            <p class="mb-0">Jobs posted before 6 PM get a worker the same day, if one is free in your area.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-5">
+          <div class="footer-brand">Shram<span>sathi</span></div>
+          <p class="mt-2 mb-0">A labour and local worker service platform. We connect families, shops and
+            small builders with verified electricians, plumbers, carpenters, painters, masons, welders
+            and helpers.</p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="workers.html">Find Workers</a></li>
+            <li><a href="post-job.html">Post a Job</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h4>Contact</h4>
+          <ul>
+            <li>support@shramsathi.in</li>
+            <li>+91 98765 43210</li>
+            <li>Government Polytechnic Road,<br>Jamnagar, Gujarat</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom d-flex flex-column flex-md-row justify-content-between">
+      <span>&copy; 2026 Shramsathi. All rights reserved.</span>
+      <span>Made by Krish Jod (256250307044) &middot; Computer Engineering, Government Polytechnic Jamnagar</span>
+    </div>
+  </footer>
+
+  <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
